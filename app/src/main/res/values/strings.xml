@@ -1,0 +1,6 @@
+
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Jarvisim</string>
+    <string name="accessibility_description">Jarvisim, kullanıcının izniyle Android ekranındaki erişilebilir metinleri okur ve izin verilen arayüz işlemlerini gerçekleştirir.</string>
+</resources>
